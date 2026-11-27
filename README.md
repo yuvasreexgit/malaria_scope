@@ -1,5 +1,8 @@
 # MalariaScope — Human Microscopy Meets Intelligent Screening
 
+**Live demo:** https://malariascope-app.streamlit.app/
+(free hosting: if the app has been asleep, the first visit takes about a minute to wake it up)
+
 Final project, Analytical Methods and Instrumentation.
 **Malaria on a Blood Smear: The Human Eye Versus an Algorithm** — Yuvasree, B.Tech Computing and Data Science (minor: Biological Sciences).
 
