@@ -1,0 +1,129 @@
+{
+  "n_images": 120,
+  "segmentation": {
+    "ref_rbc": 5917,
+    "detected": 4929,
+    "matched": 4511,
+    "recall": 0.7623795842487747,
+    "precision": 0.9151957800770948,
+    "infected_ref": 303,
+    "infected_matched": 239
+  },
+  "cnn_auc": 0.9965230438938774,
+  "colour_rule_auc": 0.9644738337015969,
+  "seconds_per_image_median": 3.7854353971779346,
+  "cnn_screening": {
+    "TP": 228,
+    "FP": 31,
+    "FN": 11,
+    "TN": 4241,
+    "sensitivity": 0.9539748953974896,
+    "sensitivity_ci": [
+      0.919477500728296,
+      0.9741091005788935
+    ],
+    "specificity": 0.9927434456928839,
+    "specificity_ci": [
+      0.9897184433330964,
+      0.9948830442430568
+    ],
+    "precision": 0.8803088803088803,
+    "precision_ci": [
+      0.8351161370942082,
+      0.9143847029554644
+    ],
+    "accuracy": 0.9906894258479273,
+    "accuracy_ci": [
+      0.9874394578101702,
+      0.9931043557313726
+    ],
+    "f1": 0.9156626506024097,
+    "fnr": 0.04602510460251046,
+    "fpr": 0.007256554307116105
+  },
+  "cnn_balanced": {
+    "TP": 228,
+    "FP": 31,
+    "FN": 11,
+    "TN": 4241,
+    "sensitivity": 0.9539748953974896,
+    "sensitivity_ci": [
+      0.919477500728296,
+      0.9741091005788935
+    ],
+    "specificity": 0.9927434456928839,
+    "specificity_ci": [
+      0.9897184433330964,
+      0.9948830442430568
+    ],
+    "precision": 0.8803088803088803,
+    "precision_ci": [
+      0.8351161370942082,
+      0.9143847029554644
+    ],
+    "accuracy": 0.9906894258479273,
+    "accuracy_ci": [
+      0.9874394578101702,
+      0.9931043557313726
+    ],
+    "f1": 0.9156626506024097,
+    "fnr": 0.04602510460251046,
+    "fpr": 0.007256554307116105
+  },
+  "colour_rule_balanced": {
+    "TP": 237,
+    "FP": 1902,
+    "FN": 2,
+    "TN": 2370,
+    "sensitivity": 0.9916317991631799,
+    "sensitivity_ci": [
+      0.9700068143347776,
+      0.9977021778642524
+    ],
+    "specificity": 0.5547752808988764,
+    "specificity_ci": [
+      0.5398291711782794,
+      0.5696229656829177
+    ],
+    "precision": 0.11079943899018233,
+    "precision_ci": [
+      0.09818873478402576,
+      0.12480562933509531
+    ],
+    "accuracy": 0.5779206384393705,
+    "accuracy_ci": [
+      0.5634474361262866,
+      0.5922612381270916
+    ],
+    "f1": 0.19932716568544992,
+    "fnr": 0.008368200836820083,
+    "fpr": 0.4452247191011236
+  },
+  "per_stage_sensitivity_cnn": {
+    "gametocyte": {
+      "n": 10,
+      "sensitivity": 0.9
+    },
+    "ring": {
+      "n": 154,
+      "sensitivity": 0.961038961038961
+    },
+    "schizont": {
+      "n": 8,
+      "sensitivity": 1.0
+    },
+    "trophozoite": {
+      "n": 67,
+      "sensitivity": 0.9402985074626866
+    }
+  },
+  "image_level": {
+    "images_with_infection": 115,
+    "flagged_given_infection": 0.9043478260869565,
+    "images_without_infection": 5,
+    "flagged_given_no_infection": 0.6,
+    "median_flags_per_image": 2.5
+  },
+  "markdown": "Real results on 120 BBBC041 test fields (different site, camera and species; never used for training).\n\n- **Segmentation:** 4511 of 5917 expert-annotated red cells found (recall 76.2%); 91.5% of detections matched an expert box. Cells cut by the image border are skipped by design.\n- **CNN on matched cells** (screening threshold): sensitivity 95.4%, specificity 99.3%, precision 88.0%; ROC-AUC 0.997 (internal NIH test: 0.992).\n- **Colour rule on the same cells:** ROC-AUC 0.964.\n- **Image level:** 90.4% of fields containing parasites received at least one flag.\n- Median processing time 3.8 s per field on this laptop.",
+  "end_to_end_sensitivity": 0.7524752475247525
+}

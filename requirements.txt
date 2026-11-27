@@ -1,0 +1,20 @@
+# MalariaScope — Python 3.12
+# CPU-only PyTorch (much smaller than the default GPU build; no graphics card needed)
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Web app
+streamlit>=1.40
+# Image processing
+opencv-python-headless>=4.10
+scikit-image>=0.24
+numpy>=1.26
+pillow>=10.0
+# Deep learning
+torch>=2.4
+torchvision>=0.19
+# Metrics and statistics
+scikit-learn>=1.5
+scipy>=1.13
+pandas>=2.2
+# Figures
+matplotlib>=3.9

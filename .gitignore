@@ -1,0 +1,13 @@
+# Python environment and caches (large, rebuilt from requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+
+# Raw datasets, downloads and image cache (~5 GB; downloadable from NIH/NLM and BBBC041)
+data/
+
+# Local tool settings and temporary files
+.claude/
+deliverables/website_screens/
+~$*
+*.tmp

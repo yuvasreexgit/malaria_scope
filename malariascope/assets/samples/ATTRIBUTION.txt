@@ -1,0 +1,11 @@
+Sample fields in this folder are from BBBC041v1 (test split), Broad Bioimage Benchmark Collection:
+https://bbbc.broadinstitute.org/BBBC041
+Licence: Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported (CC BY-NC-SA 3.0).
+Citation: Ljosa V, Sokolnicki KL, Carpenter AE. Annotated high-throughput microscopy image sets for validation. Nat Methods. 2012;9(7):637.
+
+Original file names:
+  field_A_rings.jpg                     b47c1011-0cc6-400d-9300-1c72f873a6e5.jpg  (expert: 8 ring forms)
+  field_B_rings_trophozoite.jpg         446734b7-6bc9-4a66-a3a0-49f6aa90db33.jpg  (expert: 6 ring/trophozoite)
+  field_C_gametocyte_trophozoite.jpg    c11081a1-4fd9-4003-8bd9-0727eae62d0a.jpg  (expert: 3 gametocyte/trophozoite)
+  field_D_no_parasites_annotated.jpg    ebc4056e-d766-43cf-b6b4-5dac79d96e84.jpg  (expert: 0 infected cells in this field)
+Images were copied unchanged; used for non-commercial teaching/research demonstration.

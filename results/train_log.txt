@@ -1,0 +1,12 @@
+train 19758  val 4167  (test set not loaded)
+  ep1 batch 0 loss 0.765 (4s)
+  ep1 batch 50 loss 0.064 (77s)
+  ep1 batch 100 loss 0.170 (193s)
+  ep1 batch 150 loss 0.267 (271s)
+  ep1 batch 200 loss 0.089 (342s)
+  ep1 batch 250 loss 0.110 (423s)
+  ep1 batch 300 loss 0.130 (508s)
+epoch 1: train loss 0.1799  val AUC 0.9899  val acc 0.9534  (552s)
+best val AUC 0.9899; temperature T=1.372; threshold for >= 95% val sensitivity = 0.3002
+saved models/mobilenetv2_malaria.pt
+  ep2 batch 0 loss 0.163 (1s)

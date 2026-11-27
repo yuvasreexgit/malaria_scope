@@ -1,0 +1,12 @@
+{
+  "logreg_features": {
+    "val_auc": 0.9496758535426635,
+    "threshold": 0.07936376333236694,
+    "threshold_youden": 0.3265672028064728
+  },
+  "naive_colour_rule": {
+    "val_auc": 0.9535899640625742,
+    "threshold": 0.0,
+    "threshold_youden": 0.003160643158480525
+  }
+}

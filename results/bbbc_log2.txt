@@ -1,0 +1,19 @@
+﻿1/120  refs 67  dets 53  matched 50  flagged 3  4.9s
+11/120  refs 59  dets 47  matched 40  flagged 1  4.0s
+21/120  refs 24  dets 25  matched 21  flagged 2  3.1s
+31/120  refs 51  dets 53  matched 47  flagged 4  3.1s
+41/120  refs 67  dets 34  matched 32  flagged 0  3.4s
+51/120  refs 49  dets 51  matched 48  flagged 4  4.0s
+61/120  refs 49  dets 53  matched 46  flagged 7  4.8s
+71/120  refs 58  dets 57  matched 56  flagged 7  4.4s
+81/120  refs 50  dets 47  matched 45  flagged 1  4.1s
+91/120  refs 41  dets 26  matched 25  flagged 3  3.1s
+101/120  refs 34  dets 35  matched 31  flagged 4  3.3s
+111/120  refs 53  dets 51  matched 49  flagged 2  4.0s
+Real results on 120 BBBC041 test fields (different site, camera and species; never used for training).
+
+- **Segmentation:** 4511 of 5917 expert-annotated red cells found (recall 76.2%); 91.5% of detections matched an expert box. Cells cut by the image border are skipped by design.
+- **CNN on matched cells** (screening threshold): sensitivity 95.4%, specificity 99.3%, precision 88.0%; ROC-AUC 0.997 (internal NIH test: 0.992).
+- **Colour rule on the same cells:** ROC-AUC 0.964.
+- **Image level:** 90.4% of fields containing parasites received at least one flag.
+- Median processing time 3.8 s per field on this laptop.
